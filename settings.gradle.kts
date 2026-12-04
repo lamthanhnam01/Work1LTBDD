@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Work1"
+rootProject.name = "E_learning5"
 include(":app")
  
