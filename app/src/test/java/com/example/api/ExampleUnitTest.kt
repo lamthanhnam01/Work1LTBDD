@@ -1,4 +1,4 @@
-package com.example.work1
+package com.example.api
 
 import org.junit.Test
 
