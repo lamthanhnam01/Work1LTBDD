@@ -22,6 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Work1"
+rootProject.name = "bt3"
 include(":app")
- 
