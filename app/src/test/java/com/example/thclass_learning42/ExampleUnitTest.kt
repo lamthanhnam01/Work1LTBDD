@@ -1,4 +1,4 @@
-package com.example.work1
+package com.example.thclass_learning42
 
 import org.junit.Test
 
