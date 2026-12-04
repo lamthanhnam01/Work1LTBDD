@@ -1,4 +1,4 @@
-package com.example.work1
+package com.example.libary
 
 import org.junit.Test
 
