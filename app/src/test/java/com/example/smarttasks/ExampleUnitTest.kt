@@ -1,4 +1,4 @@
-package com.example.work1
+package com.example.smarttasks
 
 import org.junit.Test
 

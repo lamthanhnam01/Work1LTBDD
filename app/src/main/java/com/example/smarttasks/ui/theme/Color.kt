@@ -1,4 +1,4 @@
-package com.example.work1.ui.theme
+package com.example.smarttasks.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
